@@ -1,0 +1,7 @@
+{
+  "name": "peerswap-app",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue"
+}
